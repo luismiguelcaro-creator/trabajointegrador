@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Buscar Libro - Sistema de Ubicación</title>
+    <link rel="icon" href="img/LOGOLIBRO.png" type="image/png">
+</head>
+
+<body>
+
+    <header>
+        <h1>Sistema de Ubicación de Libros</h1>
+        <p>Librería Central</p>
+    </header>
+
+    <nav>
+        <a href="buscar.html">Buscar Libro</a>
+        <a href="mapa.html">Ver Mapa de Estanterías</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Buscar un Libro</h2>
+            <p>Ingrese el título o autor del libro que desea encontrar.</p>
+
+            <form>
+                <label for="titulo">Título del libro:</label>
+                <input type="text" id="titulo" name="titulo" placeholder="Ej: Cien años de soledad">
+
+                <label for="autor">Autor:</label>
+                <input type="text" id="autor" name="autor" placeholder="Ej: Gabriel García Márquez">
+
+                <label for="categoria">Categoría:</label>
+                <select id="categoria" name="categoria">
+                    <option value="">-- Seleccione una categoría --</option>
+                    <option value="ficcion">Ficción</option>
+                    <option value="infantil">Infantil</option>
+                    <option value="ciencia">Ciencia</option>
+                    <option value="historia">Historia</option>
+                </select>
+
+                <button type="submit">Buscar</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Resultado de la Búsqueda</h2>
+
+            <article>
+                <h3>Cien Años de Soledad</h3>
+                <p><strong>Autor:</strong> Gabriel García Márquez</p>
+                <p><strong>ISBN:</strong> 978-0-06-088328-7</p>
+                <p><strong>Categoría:</strong> Ficción</p>
+                <hr>
+                <h4>Ubicación exacta:</h4>
+                <p><strong>Estantería:</strong> A1</p>
+                <p><strong>Nivel:</strong> 2</p>
+                <p><strong>Posición:</strong> 4</p>
+                <a href="mapa.html">Ver en el mapa</a>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proyecto Integrador - Sistema de Ubicación de Libros</p>
+        <p>Técnica en Desarrollo de Software - Semana 6</p>
+    </footer>
+
+</body>
+</html>
